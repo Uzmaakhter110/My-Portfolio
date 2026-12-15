@@ -1,0 +1,6 @@
+{
+  "name": "Uzma Akhtar Portfolio",
+  "description": "Explore Uzma Akthar's AI/ML portfolio: live RAG, LangGraph agents, Arabic NLP, Voice AI, Fraud ML, and verified GitHub benchmarks for remote & onsite roles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
